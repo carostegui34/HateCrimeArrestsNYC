@@ -62,11 +62,16 @@ width: 800px;}
     /* Any adjustments for tablets and larger go here.
     Note these styles will be applied to anything 681px or larger -- so tablet AND desktop */
 }
-
+.chart{padding:20px;
+max-width: 1000px;
+width: 800px;}
 /*********************************************************************
   YOUR DESKTOP-ONLY STYLES GO HERE
 *********************************************************************/
 @media(min-width: 729px) {
     /* Any adjustments for desktop and larger go here.
     Note these styles will be applied to anything 729px or larger -- so desktop */
+    .chart{padding:20px;
+max-width: 1000px;
+width: 800px;}
 }
